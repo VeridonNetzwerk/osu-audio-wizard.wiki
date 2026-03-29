@@ -1,4 +1,4 @@
-# Usage — step by step (idiot‑proof)
+# Usage — step by step
 
 This page shows how to use the app in plain language.
 
